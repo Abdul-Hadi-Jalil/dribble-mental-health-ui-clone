@@ -1,4 +1,3 @@
-import 'package:dribble_mental_health_ui_clone/app.dart';
 import 'package:dribble_mental_health_ui_clone/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 
